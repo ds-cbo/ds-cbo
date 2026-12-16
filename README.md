@@ -1,3 +1,3 @@
 - 👋 Hi, I’m @ds-cbo
-- 🏢 I’m working with: Python (Django), Rust, FreeBSD
+- 🏢 I’m working with: Python (Django), FreeBSD
 - 📫 How to reach me: [GitHub Discussions](https://github.com/ds-cbo/ds-cbo/discussions/new)
